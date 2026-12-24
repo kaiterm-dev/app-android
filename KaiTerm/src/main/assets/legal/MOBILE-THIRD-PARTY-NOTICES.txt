@@ -1,0 +1,31 @@
+KaiTerm for Android
+Copyright (C) 2026 Alberto Rinaudo
+
+KaiTerm for Android is free software under version 3 of the GNU General
+Public License. It comes with ABSOLUTELY NO WARRANTY. The source code is at
+https://github.com/kaiterm-dev/app-android.
+
+It includes the components below, which stay under their own licenses.
+
+Apache License 2.0
+- AndroidX and Jetpack Compose
+- Kotlin and the kotlinx libraries
+- OpenSSL 3
+
+GNU Lesser General Public License 2.1 or later
+- MariaDB Connector/J
+  https://github.com/mariadb-corporation/mariadb-connector-j
+
+BSD 3-Clause
+- libssh2
+
+Termux terminal-view and terminal-emulator, v0.118.3
+- https://github.com/termux/termux-app/blob/v0.118.3/LICENSE.md
+
+MIT
+- Phosphor Icons, Copyright (c) 2023 Phosphor Icons
+- Gogh terminal themes
+
+The bundled terminal fonts keep their embedded copyright and naming metadata.
+Their Apache 2.0, SIL Open Font License, Ubuntu Font Licence, DejaVu, and Hack
+license texts are available from the About screen.
